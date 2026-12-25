@@ -1,5 +1,5 @@
 # editline for x68k
-[editline(libeditline)](https://github.com/troglobit/editline)をX68000向けにポーティングしてみました。
+Minix系の行編集ライブラリである[[editline(libeditline)](https://github.com/troglobit/editline)をX68000向けにポーティングしてみました。
 
 ## editlineって何？
 editline(libeditline)は一行入力機能に行編集機能を付け加えるためのライブラリです。GNU readline や BSD系の editline(libedit)と同類のライブラリですがそれらと比較すると以下のような特徴があります。
